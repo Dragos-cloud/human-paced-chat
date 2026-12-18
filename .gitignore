@@ -1,0 +1,19 @@
+# Internal research used for product positioning
+streaming_fast_and_slow.pdf
+Rey2019_Article_AMeta-analysisOfTheSegmentingE.pdf
+
+# Internal release checks
+TESTING.md
+
+# Temporary review and local working files
+tmp/
+
+# Browser exports
+Paced_Chat.md
+Paced_Chat_User_Guide.md
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

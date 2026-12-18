@@ -58,11 +58,17 @@ The loopback-only rule is deliberate: this prototype is intended for a single co
 ## Quick start
 
 1. Download or clone this repository.
-2. Open `human_paced_chat.html` in a desktop browser on the same computer as LM Studio.
+2. Open `index.html` in a desktop browser on the same computer as LM Studio.
 3. In LM Studio, open **Developer > Server Settings**. Enable **CORS** and **Require Authentication**, create an API token, and start the local server. Keep **Serve on Local Network** disabled for this single-computer setup.
 4. In Paced Chat, select **Connection**, enter the token, connect, choose a loaded chat model, and send a message.
 
 There is no build step and no package installation. Select **Try sample** on the start screen to test pacing without running a model.
+
+## Use the shared page
+
+The app is published as a static GitHub Page at [dragos-cloud.github.io/human-paced-chat](https://dragos-cloud.github.io/human-paced-chat/). The page is safe to share as an interface, but every visitor needs to run their own compatible local model server.
+
+To use the shared page, a visitor must start LM Studio or another compatible server on their own computer, enable CORS, and connect from the page to their loopback address. The hosted page does not run a model, relay chat messages, receive API tokens, or provide access to the publisher's local server.
 
 ## Privacy and local operation
 
@@ -73,7 +79,7 @@ Before sharing the app beyond a single computer, reassess the browser, model-ser
 ## Project layout
 
 ```text
-human_paced_chat.html  Application and bundled browser-side dependencies
+index.html              Application and bundled browser-side dependencies; GitHub Pages entry point
 LICENSE                MIT license for the project-authored code
 ```
 
